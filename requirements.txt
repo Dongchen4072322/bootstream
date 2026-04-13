@@ -1,0 +1,8 @@
+torch>=2.3.0
+numpy
+mujoco
+dm-control
+pymunk
+scikit-learn
+matplotlib
+tqdm
